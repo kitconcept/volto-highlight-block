@@ -8,6 +8,8 @@
 
 <!-- towncrier release notes start -->
 
+## 5.4.0 (2026-12-09)
+
 ## 5.3.0 (2026-11-24)
 
 ### Feature
